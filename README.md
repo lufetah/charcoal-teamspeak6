@@ -2,9 +2,9 @@
 
 Charcoal is a neutral dark grey user theme with silver accents, brighter secondary text, and TeamSpeak’s built-in presence and voice indicators.
 
-[Download Charcoal-TeamSpeak6.zip](https://github.com/lufetah/charcoal-teamspeak6/raw/refs/heads/main/Charcoal-TeamSpeak6.zip)
+[Download Charcoal-TeamSpeak6.zip](https://github.com/lufetah/charcoal-teamspeak6/releases/latest/download/Charcoal-TeamSpeak6.zip)
 
-![Charcoal palette preview with a sample channel list and chat](local.teamspeak.charcoal/preview.png)
+![Charcoal running in the TeamSpeak 6 Appearance settings](preview.png)
 
 ## Install on Windows
 
