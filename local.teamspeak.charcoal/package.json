@@ -1,7 +1,7 @@
 {
   "name": "Charcoal for TeamSpeak 6",
   "description": "A neutral dark grey user theme with silver accents and brighter secondary text.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "identifier": "local.teamspeak.charcoal",
   "engines": {
     "teamspeak": 1
