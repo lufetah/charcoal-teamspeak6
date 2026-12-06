@@ -1,0 +1,23 @@
+{
+  "name": "Charcoal for TeamSpeak 6",
+  "description": "A neutral dark grey user theme with silver accents and brighter secondary text.",
+  "version": "1.0.0",
+  "identifier": "local.teamspeak.charcoal",
+  "engines": {
+    "teamspeak": 1
+  },
+  "repository": "https://github.com/lufetah/charcoal-teamspeak6",
+  "image": "preview.png",
+  "license": "MIT",
+  "author": "lufetah",
+  "content": {
+    "themes": [
+      {
+        "name": "Charcoal",
+        "source": "charcoal.css",
+        "image": "preview.png",
+        "apiVersion": 1
+      }
+    ]
+  }
+}

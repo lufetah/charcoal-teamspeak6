@@ -1,0 +1,123 @@
+/* Charcoal for TeamSpeak 6. Use with the Dark stock theme. */
+:root {
+  --charcoal-chrome: #171717;
+  --charcoal-sidebar: #1c1c1c;
+  --charcoal-panel: #202020;
+  --charcoal-canvas: #252525;
+  --charcoal-raised: #2c2c2c;
+  --charcoal-hover: #343434;
+  --charcoal-selected: #3c3c3c;
+  --charcoal-line: #4c4c4c;
+  --charcoal-text: #eeeeee;
+  --charcoal-muted: #b4b4b4;
+  --charcoal-silver: #c3c3c3;
+  --charcoal-silver-light: #dedede;
+}
+
+/* TeamSpeak also declares its palette on pseudo-elements. */
+:root,
+::before,
+::after {
+  /* Window, settings, and server views */
+  --tsv-bg: var(--charcoal-canvas) !important;
+  --tsv-header-bg: var(--charcoal-panel) !important;
+  --tsv-shaded-bg: var(--charcoal-raised) !important;
+  --tsv-contrast-bg: var(--charcoal-chrome) !important;
+  --tsv-contrast-strong-bg: #121212 !important;
+  --ts-new-header-bg: var(--charcoal-chrome) !important;
+  --tsv-side-bar-bg-gradient-bottom: var(--charcoal-sidebar) !important;
+  --tsv-deviant-bg: var(--charcoal-canvas) !important;
+  --tsv-main-bg-gradient-start: var(--charcoal-canvas) !important;
+  --tsv-main-bg-gradient-end: var(--charcoal-panel) !important;
+  --tsv-preview-bg: var(--charcoal-panel) !important;
+  --strong-bg: var(--charcoal-chrome) !important;
+  --ts-primary-background: var(--charcoal-canvas) !important;
+  --ts-secondary-sidebar-titlebar-bg-color: var(--charcoal-chrome) !important;
+  --tsv-homebase-transparent-bg: rgb(23 23 23 / 70%) !important;
+  --tsv-dashboard-add-contact-bg: var(--charcoal-sidebar) !important;
+  --tsv-unrelated-activity-header-bg: var(--charcoal-panel) !important;
+  --tsv-unrelated-activity-seperator-color: var(--charcoal-line) !important;
+  --tsv-server-header-gradient-start: var(--charcoal-sidebar) !important;
+  --tsv-server-header-gradient-end: var(--charcoal-raised) !important;
+  --tsv-view-header-gradient-start: var(--charcoal-raised) !important;
+  --tsv-view-header-gradient-end: var(--charcoal-sidebar) !important;
+  --ts-tree-badges-bg: var(--charcoal-raised) !important;
+  --ts-tree-channel-bg-start: var(--charcoal-panel) !important;
+  --ts-tree-channel-bg-end: var(--charcoal-raised) !important;
+  --spacer-bg-gradient-to: var(--charcoal-selected) !important;
+  --presence-separator-presence: var(--charcoal-chrome) !important;
+  --settings-highlight-bg: var(--charcoal-hover) !important;
+  --card-background: var(--charcoal-raised) !important;
+  --card-hover-background: var(--charcoal-hover) !important;
+  --card-outline: var(--charcoal-line) !important;
+
+  /* Typography and accents */
+  --tsv-font-color: var(--charcoal-text) !important;
+  --tsv-item-title-color: var(--charcoal-text) !important;
+  --tsv-preview-font-color: var(--charcoal-text) !important;
+  --tsv-font-subtitle-color: var(--charcoal-muted) !important;
+  --tsv-item-accessory-color: var(--charcoal-muted) !important;
+  --tsv-connection-client-font-color: var(--charcoal-muted) !important;
+  --ts-primary-font-color: var(--charcoal-text) !important;
+  --ts-secondary-font-color: var(--charcoal-muted) !important;
+  --ts-third-font-color: var(--charcoal-silver-light) !important;
+  --ts-contact-typing-color: var(--charcoal-muted) !important;
+  --tsv-tint: var(--charcoal-silver) !important;
+  --tsv-tint-light: var(--charcoal-silver-light) !important;
+  --tsv-on-tint: var(--charcoal-chrome) !important;
+  --default-tsv-tint: var(--charcoal-silver) !important;
+  --ts-primary-accent-color: var(--charcoal-silver) !important;
+  --ts-menu-action-color: var(--charcoal-silver-light) !important;
+  --tsv-icon-folder: var(--charcoal-silver) !important;
+  --tsv-icon-channel-shade1: var(--charcoal-silver-light) !important;
+  --tsv-icon-channel-shade2: var(--charcoal-muted) !important;
+  --tsv-icon-channel-shade3: var(--charcoal-text) !important;
+
+  /* Buttons, selection, and menus */
+  --tsv-button-filled-bg: #484848 !important;
+  --tsv-button-hover-bg: #565656 !important;
+  --tsv-button-filled-disabled-bg: var(--charcoal-hover) !important;
+  --tsv-control-handle-active-bg: var(--charcoal-silver) !important;
+  --tsv-slider-track-bg: var(--charcoal-chrome) !important;
+  --tsv-toggle-bg: var(--charcoal-chrome) !important;
+  --tsv-shaded-bg-selection: var(--charcoal-selected) !important;
+  --tsv-shaded-item-selection: var(--charcoal-hover) !important;
+  --tsv-separation-border-color: var(--charcoal-line) !important;
+  --ts-context-menu-background: var(--charcoal-raised) !important;
+  --tsv-context-menu-item-selection: var(--charcoal-selected) !important;
+  --tsv-scrollbar-bg: #646464 !important;
+  --tsv-scrollbar-chunks--bg-1: var(--charcoal-silver) !important;
+  --tsv-scrollbar-chunks--bg-2: var(--charcoal-muted) !important;
+
+  /* Chat */
+  --tsv-chat-widget-bg: var(--charcoal-canvas) !important;
+  --tsv-chat-remote-bg: var(--charcoal-raised) !important;
+  --tsv-chat-self-bg: var(--charcoal-selected) !important;
+  --tsv-chat-self-bg-transparent: rgb(60 60 60 / 70%) !important;
+  --tsv-chat-remote-font-color: var(--charcoal-text) !important;
+  --tsv-chat-self-font-color: var(--charcoal-text) !important;
+  --tsv-chat-link-color: var(--charcoal-silver-light) !important;
+  --ts-chat-system-message-bg: var(--charcoal-panel) !important;
+  --ts-chat-system-highlight-text-color: var(--charcoal-silver-light) !important;
+
+  /* Built-in banners and discovery cards */
+  --tsv-highlight-header-bg: linear-gradient(var(--charcoal-panel), var(--charcoal-selected)) !important;
+  --tsv-highlight-header-honeycomb-bg: linear-gradient(var(--charcoal-panel), var(--charcoal-selected)) !important;
+  --tsv-content-branding-bg: radial-gradient(circle, var(--charcoal-line), var(--charcoal-canvas)) !important;
+  --tsv-content-branding-fancy-gradient-start: #565656 !important;
+  --tsv-content-branding-fancy-gradient-end: var(--charcoal-panel) !important;
+  --tsv-content-branding-servers-bg-gradient-stop-1: var(--charcoal-chrome) !important;
+  --tsv-content-branding-servers-bg-gradient-stop-2: var(--charcoal-raised) !important;
+  --tsv-content-branding-pinned-bg: radial-gradient(circle, var(--charcoal-line), var(--charcoal-sidebar)) !important;
+}
+
+.ts-chat-input-container {
+  --body-bg: var(--charcoal-raised);
+  --body-bg-contrast: var(--charcoal-panel);
+  background-color: var(--charcoal-raised);
+  border-color: var(--charcoal-line);
+}
+
+.ts-chat-input-container:focus-within {
+  border-color: var(--charcoal-silver);
+}
